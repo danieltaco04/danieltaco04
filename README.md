@@ -5,8 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=087E8B&center=true&vCenter=true&width=560&lines=From+sensor+to+screen%2C+end+to+end;Raw+data+in%2C+decisions+out;Pipelines+%C2%B7+backends+%C2%B7+apps+%C2%B7+AI" alt="typing intro" />
 </p>
 
-<h1 align="center">Hi, I'm Daniel 👋</h1>
-
 <p align="center">
   <i>I build things end to end, from the sensor or data source all the way to the screen someone makes a decision on.</i>
 </p>
